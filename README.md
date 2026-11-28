@@ -38,6 +38,7 @@ Quirks:
 - Password managed by Keyboard Controller, called System Control Processor/SCP by Zenith, and stored in 1Kbit serial EEPROM 93C46.
 - Manual: "Do not use the SHIFT or CAPS LOCK keys when entering a password. The computer differentiates between upper- and lowercase characters, making it difficult to remember the correct password." :-)
 - Despite Setup fitting on single page ZBIOS has full support for multi page layouts.
+- When Turning FDD motor ON Bios deliberately switches CPU to slow speed mode while waiting for the timeout. FDD_motor_ON (seg000:4135)
 
 # ZBIOS 'MFM-300 Monitor'
 Multi-Function Monitor (MFM) was a build-in SoftIce/Periscope like Debugger/Monitor Bios extension user could enter with a press of a button (CTRL-ALT-ENTER) _at any time_.
